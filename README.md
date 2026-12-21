@@ -38,5 +38,4 @@ Currently focused on TypeScript, Node.js, Docker, and modern backend development
 
 ## GitHub Stats
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Alejandro-27&theme=transparent&hide_border=true)](https://git.io/streak-stats)
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=Alejandro-27&theme=transparent&hide_border=true)](https://git.io/streak-stats)
