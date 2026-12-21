@@ -1,29 +1,17 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Alejandro+G%C3%B3mez;Backend+%26+Full-Stack+Developer;APIs+%C2%B7+Databases+%C2%B7+Docker+%26+Linux)](https://github.com/Alejandro-27)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=120&section=header&text=Alejandro%20G%C3%B3mez&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=16&descColor=58A6FF)
 
-Building scalable web applications with a focus on backend architecture, clean APIs, and containerized deployments.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+scalable+APIs+%26+robust+backends;SQL+(Relational)+%C2%B7+NoSQL+%C2%B7+Clean+Architecture;Linux+%C2%B7+Docker+%C2%B7+Containerized+Deployments)](https://github.com/Alejandro-27)
 
 ---
 
-### Stack
+### Tech Stack
 
-**Backend**
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
-
-
-**Frontend**
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-
-**Databases**
-![SQL](https://img.shields.io/badge/SQL_(Relational)-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1)
-![NoSQL](https://img.shields.io/badge/NoSQL-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
-
-**Infrastructure & DevOps**
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
+| Category | Technologies |
+| :--- | :--- |
+| **Backend** | [![Backend](https://skillicons.dev/icons?i=ts,js,nodejs,py)](https://github.com/Alejandro-27) |
+| **Frontend** | [![Frontend](https://skillicons.dev/icons?i=react,tailwind&theme=dark)](https://github.com/Alejandro-27) |
+| **Databases** | ![SQL](https://img.shields.io/badge/SQL_(Relational)-161b22?style=for-the-badge&logo=postgresql&logoColor=58A6FF) ![NoSQL](https://img.shields.io/badge/NoSQL-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248) |
+| **DevOps & OS** | [![DevOps](https://skillicons.dev/icons?i=docker,linux,git&theme=dark)](https://github.com/Alejandro-27) |
 
 ---
 
@@ -37,8 +25,10 @@ Building scalable web applications with a focus on backend architecture, clean A
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Alejandro-27&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)](https://git.io/streak-stats)
 
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Alejandro-27&bg_color=0d1117&color=58A6FF&line=1f6feb&point=ffffff&area=true&hide_border=true)
+
 ---
 
-[Repositories](https://github.com/Alejandro-27?tab=repositories) · [GitLab](https://gitlab.com/Alejandro_g27)
+[![GitHub Repos](https://img.shields.io/badge/Repositories-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alejandro-27?tab=repositories) [![GitLab](https://img.shields.io/badge/GitLab-161b22?style=for-the-badge&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/Alejandro_g27)
 
-![footer wave](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=80&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=70&section=footer)
