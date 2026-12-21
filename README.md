@@ -1,57 +1,44 @@
-# Alejandro Gómez
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Alejandro+G%C3%B3mez;Backend+%26+Full-Stack+Developer;APIs+%C2%B7+Databases+%C2%B7+Docker+%26+Linux)](https://github.com/Alejandro-27)
 
-### Backend & Full-Stack Developer
+Building scalable web applications with a focus on backend architecture, clean APIs, and containerized deployments.
 
-Software developer focused on building scalable and maintainable web applications, with an emphasis on backend development, REST APIs, databases, and application architecture.
+---
 
-Currently focused on TypeScript, Node.js, Docker, and modern backend development.
+### Stack
 
-## Tech Stack
+**Backend**
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
 
-### Backend
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+**Frontend**
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 
-### Frontend
+**Databases**
+![SQL](https://img.shields.io/badge/SQL_(Relational)-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![NoSQL](https://img.shields.io/badge/NoSQL-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+**Infrastructure & DevOps**
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
 
-### Databases
+---
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+### Focus
 
-### DevOps
+`API Design` · `Database Architecture` · `Auth & Security` · `Docker & Deployment`
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+---
 
-## Focus
+### Activity
 
-- Backend development
-- REST API design
-- Database architecture
-- Authentication and authorization
-- Containerized applications
-- Software architecture
-- Application deployment
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Alejandro-27&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)](https://git.io/streak-stats)
 
-## Projects
+---
 
-Selected projects and experiments are available in my repositories.
+[Repositories](https://github.com/Alejandro-27?tab=repositories) · [GitLab](https://gitlab.com/Alejandro_g27)
 
-[GitHub](https://github.com/Alejandro-27?tab=repositories)
-
-## GitHub Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Alejandro-27)](https://git.io/streak-stats)
+![footer wave](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=80&section=footer)
