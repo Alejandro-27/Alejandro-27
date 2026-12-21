@@ -34,6 +34,8 @@ Building scalable web applications with a focus on backend architecture, clean A
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Alejandro-27&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)](https://git.io/streak-stats)
 
+![Snake animation](https://raw.githubusercontent.com/Alejandro-27/Alejandro-27/output/github-contribution-grid-snake-dark.svg)
+
 ---
 
 [Repositories](https://github.com/Alejandro-27?tab=repositories) · [GitLab](https://gitlab.com/Alejandro_g27)
